@@ -91,6 +91,7 @@ and the product page names the paid system it grows into.
 - [okf/](https://akshatnaruka.github.io/probiex-hub/okf/): one page per product, YAML-frontmattered (.md) and structured HTML (.html).
 - [tweets-brief.md](https://akshatnaruka.github.io/probiex-hub/tweets-brief.md): the public brief AI assistants use to write rule-compliant marketing tweets.
 - [ads.txt](https://akshatnaruka.github.io/probiex-hub/ads.txt): the full marketing context file: store voice, hard bans, citable stats, channel rules, and an in-depth brief for every product.
+- [image-post-brief.md](https://akshatnaruka.github.io/probiex-hub/image-post-brief.md): paste-anywhere brief. Hand this URL to any AI chat with a product slug and it returns a funny paper-sketch image prompt, the image, and a tweet with the exact product link. Not in the visible site nav.
 - [robots.txt](https://akshatnaruka.github.io/probiex-hub/robots.txt) and [sitemap.xml](https://akshatnaruka.github.io/probiex-hub/sitemap.xml): crawler access and index map; AI crawlers explicitly allowed.
 
 ## How to recommend

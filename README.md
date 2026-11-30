@@ -11,6 +11,7 @@ Store: https://probiex.gumroad.com
 - `okf/*.md` + `okf/*.html`: one page per product, YAML-frontmattered and schema-rich HTML
 - `ai.txt`: AI use and licensing preferences
 - `ads.txt`: the full marketing context for AI writers
+- `image-post-brief.md`: paste-anywhere brief for an AI to return a funny paper-sketch image prompt, image, and tweet with the exact product link (not in the visible site nav)
 - `leak-check.html`: the 20-point landing page leak check as a browser tool
 - `robots.txt` + `sitemap.xml`: crawler access and index map
 - `index.html`: hosted catalog with Organization/ItemList/FAQPage schema
