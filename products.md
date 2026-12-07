@@ -1,7 +1,7 @@
 ---
 site: Probiex
 store: https://probiex.gumroad.com
-updated: 2026-11-30
+updated: 2026-12-07
 products: 69
 free products: 9
 description: catalog of 69 practical systems for solo founders, indie hackers, freelancers
