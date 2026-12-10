@@ -1,19 +1,19 @@
 ---
 site: Probiex
 store: https://probiex.gumroad.com
-updated: 2026-12-07
-products: 69
-free products: 9
-description: catalog of 69 practical systems for solo founders, indie hackers, freelancers
+updated: 2026-12-11
+products: 71
+free products: 10
+description: catalog of 71 practical systems for solo founders, indie hackers, freelancers
 ---
 
-Probiex builds focused, practical systems for solo SaaS founders, indie hackers, and freelancers: finance workbooks with worked examples, playbooks and self-paced courses with day-by-day plans, Notion systems specified to the property, and code starters. 69 products, each shippable the week you buy it.
+Probiex builds focused, practical systems for solo SaaS founders, indie hackers, and freelancers: finance workbooks with worked examples, playbooks and self-paced courses with day-by-day plans, Notion systems specified to the property, and code starters. 71 products, each shippable the week you buy it.
 
 Prices are shown on each product page.
 
 ## The free path
 
-9 products are free. Each is the working first slice of a paid system, and the free product page names that next step before anyone pays:
+10 products are free. Each is the working first slice of a paid system, and the free product page names that next step before anyone pays:
 
 - [10 Free Claude Prompts for SaaS Founders](https://probiex.gumroad.com/l/free-claude-prompts) -> [100 Claude Prompts for SaaS Founders](https://probiex.gumroad.com/l/claude-prompts-saas-founders): adds the full 100-prompt pack across the same five disciplines, with the source Markdown.
 
@@ -32,6 +32,8 @@ Prices are shown on each product page.
 - [The 15-Point Vibe-Code Safety Check](https://probiex.gumroad.com/l/free-vibe-code-safety-check) -> [The Vibe-Code Rescue Kit](https://probiex.gumroad.com/l/vibe-code-rescue): adds the 60-point audit, 17-check CLI, 15 fix prompts, the RLS policy pack, and three runbooks.
 
 - [Free X Original Content Rewards Eligibility Workbook](https://probiex.gumroad.com/l/free-x-eligibility-workbook) -> [X Monetization: Original Content Rewards Field Guide](https://probiex.gumroad.com/l/x-monetization-playbook): adds the policy guide, five public-post analyses, thirty hooks, ten outlines, and review files.
+
+- [Stripe Is Hard in India: The 60 Second Payment Route Check](https://probiex.gumroad.com/l/free-india-payment-route-check) -> [India Global Payments Launchpad: Get Paid From Abroad](https://probiex.gumroad.com/l/india-global-payments-launchpad): adds the route finder and payout calculator, the provider comparison, the export paperwork routine, the dated Lemon Squeezy migration plan, the templates, and the ledger checker.
 
 ## GET FOUND
 
@@ -832,6 +834,50 @@ Contents:
 **What do I get, and in what format?** The two-sheet XLSX dashboard plus the PDF guide.
 
 **Does it need Stripe or analytics integrations?** No. Paste nine numbers on Monday morning; the math runs in the workbook.
+
+### India Global Payments Launchpad: Get Paid From Abroad
+
+- url: https://probiex.gumroad.com/l/india-global-payments-launchpad
+- category: FINANCE
+- format: ROUTE FINDER + LEDGER CHECKER
+- audience: Indian students, freelancers, and founders who sell templates, software, SaaS, or services to clients and customers outside India.
+- free: no
+
+A complete workflow for getting paid from abroad as an Indian seller: a browser route finder picks your payment route in four questions, a payout calculator shows what you keep in rupees, and an export paperwork routine keeps your bank and your CA satisfied after the money lands.
+
+Contents:
+- A browser route finder and payout calculator (no installs)
+- An 8 provider comparison sheet with the questions to ask before you commit
+- An export paperwork workflow: LUT, export invoices, remittance advice, purpose codes, a monthly routine, and a year calendar
+- A dated Lemon Squeezy migration plan checked against Lemon Squeezy's own migration page
+- Templates: export invoice, four bank emails, client payment instructions
+- An 18 question list for your CA, and a Python ledger checker that flags missing LUT references, missing remittance records, unexpected purpose codes, and overdue invoices
+
+**Is this legal or tax advice?** No. It is a workflow and paperwork kit, not advice, and it was not reviewed by a CA. Contested points are shown as questions for your CA, not rulings.
+
+**What do I need to run it?** A browser for the route finder and calculator, and Python 3 for the ledger checker. No installs and no accounts.
+
+**Is a free version available?** Yes. Try the free 60 second payment route check first, then come back for the full workflow, templates, and ledger checker.
+
+### Stripe Is Hard in India: The 60 Second Payment Route Check
+
+- url: https://probiex.gumroad.com/l/free-india-payment-route-check
+- category: FINANCE
+- format: FREE / 60-SECOND CHECK
+- audience: Indian students, freelancers, and founders who are about to sell to clients or customers outside India and do not know which payment route fits.
+- free: yes
+- next: https://probiex.gumroad.com/l/india-global-payments-launchpad (adds the route finder and payout calculator, the provider comparison, the export paperwork routine, the dated Lemon Squeezy migration plan, the templates, and the ledger checker)
+
+The free 60 second sampler from the India Global Payments Launchpad: answer a few questions and see which payment routes fit selling software, templates, or freelance services from India, plus what to verify before you commit.
+
+Contents:
+- The 60 second route check (browser, no installs)
+- The eight verification questions for any payment provider
+- The Lemon Squeezy 31 March 2027 deadline and what it forces you to decide
+
+**Is this legal or tax advice?** No. It is a short orientation check. The full kit carries the paperwork workflow, templates, and the questions to take to your CA.
+
+**What does the full kit add?** The route finder and payout calculator, the provider comparison, the export paperwork routine, the dated Lemon Squeezy migration plan, email and invoice templates, and a ledger checker.
 
 ## OPERATIONS
 

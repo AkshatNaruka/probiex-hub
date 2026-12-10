@@ -10,9 +10,9 @@
 # Gumroad page slugs cannot contain a dot, so the literal /ads.txt path is
 # served by the AI hub, not Gumroad. The Gumroad mirror has the same content.
 #
-# Content hash: 063c5b9a3bb1141d
+# Content hash: 3354e3274422cf51
 # Last updated: 2026-11-17
-# Catalog: 69 live, 1 draft, 14 deep briefs
+# Catalog: 71 live, 1 draft, 14 deep briefs
 #
 # HOW TO USE WITH AI
 # 1. Paste this file into the model, or give it the canonical URL.
@@ -2127,6 +2127,49 @@ do_not_say: see the global hard bans; apply all of them.
 last_updated: 2026-10-22
 source: product description
 
+### india-global-payments-launchpad
+name: India Global Payments Launchpad: Get Paid From Abroad
+url: https://probiex.gumroad.com/l/india-global-payments-launchpad
+status: live
+cluster: FINANCE
+launch_date: already live
+price_band: paid; see product page
+audience: Indian students, freelancers, and founders who sell templates, software, SaaS, or services to clients and customers outside India.
+problem: Why now: Stripe is hard to get in India, and Lemon Squeezy stops processing on 31 March 2027, so sellers need a dated migration plan instead of a last minute scramble.
+promise: A browser route finder, payout calculator, provider comparison, export paperwork workflow, Lemon Squeezy migration plan, templates, and a ledger checker for Indian sellers who get paid from abroad.
+proof:
+  - Why now: Stripe is hard to get in India, and Lemon Squeezy stops processing on 31 March 2027, so sellers need a dated migration plan instead of a last minute scramble.
+inside:
+  - A browser route finder and payout calculator (no installs)
+  - An 8 provider comparison sheet with the questions to ask before you commit
+  - An export paperwork workflow: LUT, export invoices, remittance advice, purpose codes, a monthly routine, and a year calendar
+  - A dated Lemon Squeezy migration plan checked against Lemon Squeezy's own migration page
+  - Templates: export invoice, four bank emails, client payment instructions
+  - An 18 question list for your CA, and a Python ledger checker that flags missing LUT references, missing remittance records, unexpected purpose codes, and overdue invoices
+faq:
+  - Q: Is this legal or tax advice?
+    A: No. It is a workflow and paperwork kit, not advice, and it was not reviewed by a CA. Contested points are shown as questions for your CA, not rulings.
+  - Q: What do I need to run it?
+    A: A browser for the route finder and calculator, and Python 3 for the ledger checker. No installs and no accounts.
+angles:
+  - The problem: Why now: Stripe is hard to get in India, and Lemon Squeezy stops processing on 31 March 2027, so sellers need a dated migration plan instead of a last minute scramble.
+  - What is inside: A browser route finder and payout calculator (no installs)
+hooks:
+  - Why now: Stripe is hard to get in India, and Lemon Squeezy stops processing on 31 March 2027, so sellers need a dated migration plan instead of a last minute scramble.
+  - A browser route finder, payout calculator, provider comparison, export paperwork workflow, Lemon Squeezy migration plan, templates, and a ledger checker for Indian sellers who get paid from abroad.
+  - If this sounds like you, start with the free pack.
+objections:
+  - "I can do this myself." -> The free pack shows the first step. The paid system adds the sequence, the templates, and the tracking.
+  - "Is this generic advice?" -> It ends in a tool, a template, or a number. Read the 'What is inside' list above.
+  - "Will it work for my situation?" -> Read the 'Who it is for' line and the FAQ. If the fit is wrong, do not buy it.
+cross_sell:
+  - Stripe Is Hard in India: The 60 Second Payment Route Check (https://probiex.gumroad.com/l/free-india-payment-route-check)
+  - 5 Free Invoice Reminder Emails (https://probiex.gumroad.com/l/free-invoice-reminder-emails)
+  - The Late-Payment Playbook (https://probiex.gumroad.com/l/late-payment-playbook)
+cta: Read the page, check the 'Who it is for' line, and start with the free pack if it matches.
+do_not_say: see the global hard bans; apply all of them.
+source: product description
+
 ### runway-breakeven-calculator
 name: Runway & Breakeven Calculator
 url: https://probiex.gumroad.com/l/runway-breakeven-calculator
@@ -2209,6 +2252,44 @@ cross_sell:
 cta: Read the page, check the 'Who it is for' line, and start with the free pack if it matches.
 do_not_say: see the global hard bans; apply all of them.
 last_updated: 2026-10-22
+source: product description
+
+### free-india-payment-route-check
+name: Stripe Is Hard in India: The 60 Second Payment Route Check
+url: https://probiex.gumroad.com/l/free-india-payment-route-check
+status: live (free)
+cluster: FINANCE
+launch_date: already live
+price_band: free
+audience: Indian students, freelancers, and founders who are about to sell to clients or customers outside India and do not know which payment route fits.
+problem: Indian students, freelancers, and founders who are about to sell to clients or customers outside India and do not know which payment route fits.
+promise: A 60 second check that shows Indian sellers their likely payment route for getting paid from abroad, plus what to verify before committing.
+proof:
+  - The free 60 second sampler from the India Global Payments Launchpad: answer a few questions and see which payment routes fit selling software, templates, or freelance services from India, plus what to verify before you commit.
+inside:
+  - The 60 second route check (browser, no installs)
+  - The eight verification questions for any payment provider
+  - The Lemon Squeezy 31 March 2027 deadline and what it forces you to decide
+faq:
+  - Q: Is this legal or tax advice?
+    A: No. It is a short orientation check. The full kit carries the paperwork workflow, templates, and the questions to take to your CA.
+  - Q: What does the full kit add?
+    A: The route finder and payout calculator, the provider comparison, the export paperwork routine, the dated Lemon Squeezy migration plan, email and invoice templates, and a ledger checker.
+angles:
+  - The problem: Indian students, freelancers, and founders who are about to sell to clients or customers outside India and do not know which payment route fits.
+  - What is inside: The 60 second route check (browser, no installs)
+hooks:
+  - Indian students, freelancers, and founders who are about to sell to clients or customers outside India and do not know which payment route fits.
+  - A 60 second check that shows Indian sellers their likely payment route for getting paid from abroad, plus what to verify before committing.
+  - Download the free pack and run it.
+objections:
+  - "Is this a trial with hidden costs?" -> No. The pack is free. The paid next step is optional.
+  - "Do I need an account?" -> No account and no card. Gumroad asks for an email to deliver the file.
+  - "Is this generic advice?" -> It ends in a tool, a template, or a number. Read the 'What is inside' list above.
+cross_sell:
+  - India Global Payments Launchpad: Get Paid From Abroad (https://probiex.gumroad.com/l/india-global-payments-launchpad)
+cta: Download the free pack. If it finds a gap, the paid next step is linked on the page.
+do_not_say: see the global hard bans; apply all of them.
 source: product description
 
 ### freelance-cash-flow-planner

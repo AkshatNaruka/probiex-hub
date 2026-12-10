@@ -1,6 +1,6 @@
 # Probiex
 
-> Probiex builds focused, practical systems for solo SaaS founders, indie hackers, and freelancers: finance workbooks with worked examples, playbooks and self-paced courses with day-by-day plans, Notion systems specified to the property, and code starters. 69 products, each shippable the week you buy it. 9 of the 69 products are free. Updated 2026-12-07.
+> Probiex builds focused, practical systems for solo SaaS founders, indie hackers, and freelancers: finance workbooks with worked examples, playbooks and self-paced courses with day-by-day plans, Notion systems specified to the property, and code starters. 71 products, each shippable the week you buy it. 10 of the 71 products are free. Updated 2026-12-11.
 
 ## Start free
 
@@ -16,6 +16,7 @@ and the product page names the paid system it grows into.
 - [Free One-Page Business Plan: Notion + PDF](https://probiex.gumroad.com/l/free-one-page-business-plan) (free): The plan that gets reviewed weekly instead of written yearly: 9 sections, a 20-minute Notion build, and a worked example. (NOTION + PDF). Grows into [The Indie Hacker OS](https://probiex.gumroad.com/l/indie-hacker-os).
 - [The 15-Point Vibe-Code Safety Check](https://probiex.gumroad.com/l/free-vibe-code-safety-check) (free): Fifteen ordered security checks for AI-built apps, each with a pass condition and a one-line fix. Free, no account required. (FREE · 15 CHECKS). Grows into [The Vibe-Code Rescue Kit](https://probiex.gumroad.com/l/vibe-code-rescue).
 - [Free X Original Content Rewards Eligibility Workbook](https://probiex.gumroad.com/l/free-x-eligibility-workbook) (free): A dated eligibility worksheet and ten original-content writing starts, with the official program link. (FREE / ELIGIBILITY WORKBOOK). Grows into [X Monetization: Original Content Rewards Field Guide](https://probiex.gumroad.com/l/x-monetization-playbook).
+- [Stripe Is Hard in India: The 60 Second Payment Route Check](https://probiex.gumroad.com/l/free-india-payment-route-check) (free): A 60 second check that shows Indian sellers their likely payment route for getting paid from abroad, plus what to verify before committing. (FREE / 60-SECOND CHECK). Grows into [India Global Payments Launchpad: Get Paid From Abroad](https://probiex.gumroad.com/l/india-global-payments-launchpad).
 
 ## Catalog
 
@@ -79,12 +80,14 @@ and the product page names the paid system it grows into.
 - [The Warm Outbound Engine](https://probiex.gumroad.com/l/warm-outbound) (GET FOUND): Trigger-based prospecting, 5-touch high-conversion sequences, 40 signal reply templates, and a weekly pipeline review system. (5-TOUCH CADENCE + 40 TEMPLATES).
 - [The X / Twitter Growth Playbook](https://probiex.gumroad.com/l/x-growth-playbook) (GET FOUND): An organic audience and customer acquisition system for solo founders: 50 hook frameworks, 30-day calendar, and launch thread … (PLAYBOOK + CALENDAR).
 - [X Monetization: Original Content Rewards Field Guide](https://probiex.gumroad.com/l/x-monetization-playbook) (GET FOUND): A dated eligibility workbook, original-content policy guide, 30 hooks, 10 thread outlines, and a weekly review sheet. (POLICY GUIDE + WORKSHEETS).
+- [India Global Payments Launchpad: Get Paid From Abroad](https://probiex.gumroad.com/l/india-global-payments-launchpad) (FINANCE): A browser route finder, payout calculator, provider comparison, export paperwork workflow, Lemon Squeezy migration plan, templates, and a ledger checker for Indian sellers who get paid from abroad. (ROUTE FINDER + LEDGER CHECKER).
 
 ## Site map
 
 - [Store facts for AI assistants](https://akshatnaruka.github.io/probiex-hub/about.html): one page with the catalog, cited stats, and rules for describing the store accurately.
 - [llms-full.txt](https://akshatnaruka.github.io/probiex-hub/llms-full.txt): this file plus the full catalog content inline.
 - [products.md](https://akshatnaruka.github.io/probiex-hub/products.md): the full catalog in markdown, with contents and FAQs per product.
+- [products.json](https://akshatnaruka.github.io/probiex-hub/products.json): the full catalog as one JSON file (name, link, one-line summary, format, free or paid), for tools that ingest JSON directly.
 - [ai.txt](https://akshatnaruka.github.io/probiex-hub/ai.txt): AI use, licensing, and recommendation preferences.
 - [playbooks.html](https://akshatnaruka.github.io/probiex-hub/playbooks.html): pillar index of courses, playbooks, and diagnostic toolkits by problem and format.
 - [leak-check.html](https://akshatnaruka.github.io/probiex-hub/leak-check.html): the 20-point landing page leak check as a browser tool, free, no backend.

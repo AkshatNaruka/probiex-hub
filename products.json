@@ -1,0 +1,718 @@
+{
+ "store": "https://probiex.gumroad.com",
+ "updated": "2026-12-11",
+ "products": 71,
+ "free": 10,
+ "items": [
+  {
+   "name": "SaaS Activation & Retention OS",
+   "slug": "activation-retention",
+   "url": "https://probiex.gumroad.com/l/activation-retention",
+   "summary": "An aha-moment mapping framework, 7-day behavioral onboarding sequence, early churn signal scorecard, and weekly retention review.",
+   "format": "AHA BLUEPRINT + 7-DAY NUDGES",
+   "category": "GET FOUND",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "AI Agent Blueprint Stack",
+   "slug": "ai-agent-blueprint-stack",
+   "url": "https://probiex.gumroad.com/l/ai-agent-blueprint-stack",
+   "summary": "An agent-powered operation, hand over.",
+   "format": "AGENTS \u00b7 SCHEMAS",
+   "category": "AI & PROMPTS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "AI Agent Production System",
+   "slug": "ai-agent-production",
+   "url": "https://probiex.gumroad.com/l/ai-agent-production",
+   "summary": "An automated eval test harness, tool-permission guardrails, cost-ceiling limiters, and incident runbooks for shipping reliable \u2026",
+   "format": "EVAL HARNESS + RUNBOOKS",
+   "category": "SHIP SAFE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "AI Literacy Engineering Kit",
+   "slug": "ai-literacy-kit",
+   "url": "https://probiex.gumroad.com/l/ai-literacy-kit",
+   "summary": "30 lesson plans that teach students to think critically with AI, not avoid it.",
+   "format": "30 LESSON PLANS",
+   "category": "CAREER & TEACHING",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "AI Resume Optimizer Spec + Kit",
+   "slug": "ai-resume-optimizer",
+   "url": "https://probiex.gumroad.com/l/ai-resume-optimizer",
+   "summary": "A complete spec and launch kit for a resume tool.",
+   "format": "SPEC + KIT",
+   "category": "CAREER & TEACHING",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The AI-Slop Audit",
+   "slug": "ai-slop-audit",
+   "url": "https://probiex.gumroad.com/l/ai-slop-audit",
+   "summary": "A 20-tell scoring system for catching AI-sounding writing before you publish it. 15-minute audit.",
+   "format": "20-TELL AUDIT",
+   "category": "AI & PROMPTS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The ATS Resume Pack",
+   "slug": "ats-resume-pack",
+   "url": "https://probiex.gumroad.com/l/ats-resume-pack",
+   "summary": "Six worked-example resumes as DOCX masters, built to survive how applicant tracking systems parse documents.",
+   "format": "6 DOCX MASTERS",
+   "category": "CAREER & TEACHING",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Break-Even CAC Calculator",
+   "slug": "break-even-cac-calculator",
+   "url": "https://probiex.gumroad.com/l/break-even-cac-calculator",
+   "summary": "The CAC your margins cannot sustain.",
+   "format": "CAC FLOOR",
+   "category": "FINANCE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "100 Claude Prompts for SaaS Founders",
+   "slug": "claude-prompts-saas-founders",
+   "url": "https://probiex.gumroad.com/l/claude-prompts-saas-founders",
+   "summary": "100 copy-paste Claude prompts that run your SaaS business: research, launch, copy, and growth.",
+   "format": "100 PROMPTS \u00b7 PDF + MD",
+   "category": "AI & PROMPTS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Freelance Client Portal for Notion",
+   "slug": "client-portal-os",
+   "url": "https://probiex.gumroad.com/l/client-portal-os",
+   "summary": "A client-facing portal in Notion: deliverables, milestones, approvals, and a decision log clients can check themselves.",
+   "format": "NOTION \u00b7 PORTAL",
+   "category": "OPERATIONS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Cold Email Deliverability & DNS Kit",
+   "slug": "cold-email-deliverability-kit",
+   "url": "https://probiex.gumroad.com/l/cold-email-deliverability-kit",
+   "summary": "A zero-dependency DNS diagnostic CLI tool (inbox-check), copy-paste authentication records, and 2026 bulk sender compliance \u2026",
+   "format": "CLI + DNS TEMPLATES",
+   "category": "GET FOUND",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Cold Outreach Reply Pack",
+   "slug": "cold-outreach-reply-pack",
+   "url": "https://probiex.gumroad.com/l/cold-outreach-reply-pack",
+   "summary": "40+ reply templates sorted by the objection.",
+   "format": "40+ REPLIES",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Course Builder for Notion",
+   "slug": "course-curriculum-builder",
+   "url": "https://probiex.gumroad.com/l/course-curriculum-builder",
+   "summary": "Course architecture in Notion: outcome gates per module, a recording queue, and a feedback loop.",
+   "format": "NOTION \u00b7 COURSE",
+   "category": "CAREER & TEACHING",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Cross-Agent Repo Workflows: Claude, Codex and Cursor",
+   "slug": "cross-agent-repo-workflows",
+   "url": "https://probiex.gumroad.com/l/cross-agent-repo-workflows",
+   "summary": "Twelve tool-specific repo instruction files, four stack profiles, eight handoff runbooks, and a manifest validator.",
+   "format": "12 RULE FILES + 8 RUNBOOKS",
+   "category": "AI & PROMPTS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "First 100 Customers: Warm Signal Playbook",
+   "slug": "first-100-customers",
+   "url": "https://probiex.gumroad.com/l/first-100-customers",
+   "summary": "Stop spraying cold messages. Reach people at the exact moment they need you.",
+   "format": "21-DAY PLAN",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Founder Anti-Burnout Weekly System",
+   "slug": "founder-anti-burnout-system",
+   "url": "https://probiex.gumroad.com/l/founder-anti-burnout-system",
+   "summary": "Escape the developer's safe room. A 15h/week structure that ships and sells.",
+   "format": "15H/WEEK",
+   "category": "OPERATIONS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Founder Finance Bundle",
+   "slug": "founder-finance-bundle",
+   "url": "https://probiex.gumroad.com/l/founder-finance-bundle",
+   "summary": "Six finance workbooks in one checkout: rate floor, runway, CAC ceiling, metrics, pricing, and cash forecast.",
+   "format": "6 WORKBOOKS \u00b7 ONE CHECKOUT",
+   "category": "BUNDLE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "10 Free Claude Prompts for SaaS Founders",
+   "slug": "free-claude-prompts",
+   "url": "https://probiex.gumroad.com/l/free-claude-prompts",
+   "summary": "Free starter ten: two Claude prompts from each category of the 100-prompt pack, ready to paste.",
+   "format": "FREE \u00b7 10 PROMPTS",
+   "category": "AI & PROMPTS",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/claude-prompts-saas-founders"
+  },
+  {
+   "name": "25 Free Cold Email First Lines",
+   "slug": "free-cold-email-openers",
+   "url": "https://probiex.gumroad.com/l/free-cold-email-openers",
+   "summary": "Twenty-five first lines grouped by scenario, plus the five rules that keep an opener about them, not you.",
+   "format": "FREE \u00b7 25 LINES",
+   "category": "GETTING CUSTOMERS",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/cold-outreach-reply-pack"
+  },
+  {
+   "name": "5 Free Invoice Reminder Emails",
+   "slug": "free-invoice-reminder-emails",
+   "url": "https://probiex.gumroad.com/l/free-invoice-reminder-emails",
+   "summary": "Five copy-paste emails that keep invoices out of the late pile: pre-due, due-day, day 1, day 14, and the final notice.",
+   "format": "FREE \u00b7 5 EMAILS",
+   "category": "FINANCE",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/late-payment-playbook"
+  },
+  {
+   "name": "Free Landing Page Leak Check: 20 Points",
+   "slug": "free-landing-page-checklist",
+   "url": "https://probiex.gumroad.com/l/free-landing-page-checklist",
+   "summary": "A pass-or-miss check for your landing page: 20 points, a fix line per miss, and scoring bands that say polish, patch, or rebuild.",
+   "format": "FREE \u00b7 20 CHECKS",
+   "category": "GETTING CUSTOMERS",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/landing-page-conversion-audit"
+  },
+  {
+   "name": "Free Launch Day Checklist: 40 Checks",
+   "slug": "free-launch-day-checklist",
+   "url": "https://probiex.gumroad.com/l/free-launch-day-checklist",
+   "summary": "Forty ordered checks from T-24h to T+72h: product, checkout, content, the launch, first-day replies, and the retro.",
+   "format": "40 CHECKS",
+   "category": "BUILDS",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/launch-week-email-kit"
+  },
+  {
+   "name": "Free News Carousel Starter: Three Editable SVG Slides",
+   "slug": "free-news-carousel-starter",
+   "url": "https://probiex.gumroad.com/l/free-news-carousel-starter",
+   "summary": "Cover, context, and source-note SVG templates in a 1080 x 1350 tech theme, with editing instructions.",
+   "format": "FREE / 3 SVG TEMPLATES",
+   "category": "GET FOUND",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/news-carousel-studio"
+  },
+  {
+   "name": "Free One-Page Business Plan: Notion + PDF",
+   "slug": "free-one-page-business-plan",
+   "url": "https://probiex.gumroad.com/l/free-one-page-business-plan",
+   "summary": "The plan that gets reviewed weekly instead of written yearly: 9 sections, a 20-minute Notion build, and a worked example.",
+   "format": "NOTION + PDF",
+   "category": "BUILDS",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/indie-hacker-os"
+  },
+  {
+   "name": "The 15-Point Vibe-Code Safety Check",
+   "slug": "free-vibe-code-safety-check",
+   "url": "https://probiex.gumroad.com/l/free-vibe-code-safety-check",
+   "summary": "Fifteen ordered security checks for AI-built apps, each with a pass condition and a one-line fix. Free, no account required.",
+   "format": "FREE \u00b7 15 CHECKS",
+   "category": "SHIP SAFE",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/vibe-code-rescue"
+  },
+  {
+   "name": "Free X Original Content Rewards Eligibility Workbook",
+   "slug": "free-x-eligibility-workbook",
+   "url": "https://probiex.gumroad.com/l/free-x-eligibility-workbook",
+   "summary": "A dated eligibility worksheet and ten original-content writing starts, with the official program link.",
+   "format": "FREE / ELIGIBILITY WORKBOOK",
+   "category": "GET FOUND",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/x-monetization-playbook"
+  },
+  {
+   "name": "Freelance 1099 & Tax Planner",
+   "slug": "freelance-1099-tax",
+   "url": "https://probiex.gumroad.com/l/freelance-1099-tax",
+   "summary": "An estimated quarterly tax calculation model, comprehensive deduction checklist, and invoice legal clauses for freelancers and \u2026",
+   "format": "MODEL + CHECKLIST",
+   "category": "RUN SOLO",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Freelance Cash-Flow Planner",
+   "slug": "freelance-cash-flow-planner",
+   "url": "https://probiex.gumroad.com/l/freelance-cash-flow-planner",
+   "summary": "A 90-day rolling plan for the money you actually have.",
+   "format": "90-DAY FORECAST",
+   "category": "FINANCE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Freelance Contract Pack",
+   "slug": "freelance-contract-pack",
+   "url": "https://probiex.gumroad.com/l/freelance-contract-pack",
+   "summary": "Six fill-in contracts for freelancers: MSA, SOW, NDA, IP assignment, change order, and deposit rider.",
+   "format": "6 DOCUMENTS",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Freelancer Rate Calculator",
+   "slug": "freelancer-rate-calculator",
+   "url": "https://probiex.gumroad.com/l/freelancer-rate-calculator",
+   "summary": "What to bill so the math works, as a workbook.",
+   "format": "RATE FLOOR",
+   "category": "FINANCE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "GEO Operations System",
+   "slug": "geo-operations-system",
+   "url": "https://probiex.gumroad.com/l/geo-operations-system",
+   "summary": "Get your content cited by ChatGPT, Perplexity, and Google AI Overviews with a repeatable scoring system.",
+   "format": "0\u2013100 + CLI",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "India Fresher Application Kit: Evidence to Interview",
+   "slug": "india-fresher-application-kit",
+   "url": "https://probiex.gumroad.com/l/india-fresher-application-kit",
+   "summary": "An evidence-first application workbook, thirty tailoring prompts, project-story templates, outreach drafts, and an interview \u2026",
+   "format": "30 PROMPTS + APPLICATION KIT",
+   "category": "CAREER & TEACHING",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Indie Hacker OS",
+   "slug": "indie-hacker-os",
+   "url": "https://probiex.gumroad.com/l/indie-hacker-os",
+   "summary": "6 linked Notion databases for ideas, projects, revenue, audience, and operations.",
+   "format": "6 DATABASES",
+   "category": "OPERATIONS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Indie Launch Execution Kit: Seven Days to Submission",
+   "slug": "indie-launch-execution-kit",
+   "url": "https://probiex.gumroad.com/l/indie-launch-execution-kit",
+   "summary": "A seven-day execution plan, researched submission destinations, Product Hunt copy worksheets, and a source-and-result tracker.",
+   "format": "7-DAY PLAN + TRACKER",
+   "category": "BUILDS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Job-Search OS for Notion",
+   "slug": "job-search-os",
+   "url": "https://probiex.gumroad.com/l/job-search-os",
+   "summary": "Run your job search like a campaign: applications, contacts, follow-up dates, and offer math in one system.",
+   "format": "NOTION \u00b7 SEARCH",
+   "category": "CAREER & TEACHING",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Landing Page Conversion Audit",
+   "slug": "landing-page-conversion-audit",
+   "url": "https://probiex.gumroad.com/l/landing-page-conversion-audit",
+   "summary": "60-point scorecard: find the leak, fix it in order.",
+   "format": "60-POINT AUDIT",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Late-Payment Playbook",
+   "slug": "late-payment-playbook",
+   "url": "https://probiex.gumroad.com/l/late-payment-playbook",
+   "summary": "The 5-layer collection system for freelancers: contract clauses, deposits, reminder emails, and an escalation ladder that gets \u2026",
+   "format": "PDF + EMAIL KIT",
+   "category": "FINANCE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Launch Bundle",
+   "slug": "launch-bundle",
+   "url": "https://probiex.gumroad.com/l/launch-bundle",
+   "summary": "Four launch systems in one checkout: outreach replies, launch emails, the 30-day ship plan, and first-100 distribution.",
+   "format": "4 SYSTEMS \u00b7 ONE CHECKOUT",
+   "category": "BUNDLE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Launch Week Email Kit",
+   "slug": "launch-week-email-kit",
+   "url": "https://probiex.gumroad.com/l/launch-week-email-kit",
+   "summary": "The seven emails that decide whether a launch ships.",
+   "format": "7 EMAILS",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "LaunchKit Starter",
+   "slug": "launchkit-starter",
+   "url": "https://probiex.gumroad.com/l/launchkit-starter",
+   "summary": "Production-ready Next.js 15 SaaS starter with auth, billing, DB, i18n.",
+   "format": "NEXT.JS STARTER",
+   "category": "BUILDS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Compliant LinkedIn Automation Stack",
+   "slug": "linkedin-automation-stack",
+   "url": "https://probiex.gumroad.com/l/linkedin-automation-stack",
+   "summary": "An official REST API-compliant posting engine, n8n workflow templates, and CLI scheduler for safe distribution without account \u2026",
+   "format": "CLI + N8N + GUIDES",
+   "category": "GET FOUND",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "90-Day LinkedIn Content Playbook",
+   "slug": "linkedin-content-playbook",
+   "url": "https://probiex.gumroad.com/l/linkedin-content-playbook",
+   "summary": "A day-by-day 90-day plan to grow on LinkedIn as a SaaS founder.",
+   "format": "90 DAYS",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Notion Meeting OS",
+   "slug": "meeting-os",
+   "url": "https://probiex.gumroad.com/l/meeting-os",
+   "summary": "Meeting notes, decisions, and owner-assigned actions with a Friday review that closes every loop the week opened.",
+   "format": "NOTION \u00b7 MEETINGS",
+   "category": "OPERATIONS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "n8n Solopreneur Workflows",
+   "slug": "n8n-solopreneur-workflows",
+   "url": "https://probiex.gumroad.com/l/n8n-solopreneur-workflows",
+   "summary": "Automation workflows that run your week.",
+   "format": "3 WORKFLOWS",
+   "category": "AI & PROMPTS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "News Carousel Studio: Editable News Layouts",
+   "slug": "news-carousel-studio",
+   "url": "https://probiex.gumroad.com/l/news-carousel-studio",
+   "summary": "Three themes, ten SVG layouts in two sizes, twenty sourced slides adapted from five public @probiex007 posts, and a publishing \u2026",
+   "format": "60 SVG TEMPLATES",
+   "category": "GET FOUND",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "News Creator Workspace: Obsidian and Notion Import Kit",
+   "slug": "news-creator-workspace",
+   "url": "https://probiex.gumroad.com/l/news-creator-workspace",
+   "summary": "An empty Obsidian vault, Notion CSV templates, source verification, correction logging, repurposing records, and weekly review \u2026",
+   "format": "VAULT + CSV IMPORTS",
+   "category": "OPERATIONS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Notion Content Calendar",
+   "slug": "notion-content-calendar",
+   "url": "https://probiex.gumroad.com/l/notion-content-calendar",
+   "summary": "A social content database, not a sticker board.",
+   "format": "NOTION \u00b7 CONTENT",
+   "category": "OPERATIONS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Notion Founder Bundle",
+   "slug": "notion-founder-bundle",
+   "url": "https://probiex.gumroad.com/l/notion-founder-bundle",
+   "summary": "Three Notion systems in one checkout: Founder CRM, Content Calendar, and Indie Hacker OS.",
+   "format": "3 SYSTEMS \u00b7 ONE CHECKOUT",
+   "category": "BUNDLE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Notion Founder CRM",
+   "slug": "notion-founder-crm",
+   "url": "https://probiex.gumroad.com/l/notion-founder-crm",
+   "summary": "A founder CRM you build in one session.",
+   "format": "NOTION \u00b7 CRM",
+   "category": "OPERATIONS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Offer & Pricing Stress Test",
+   "slug": "offer-pricing-stress-test",
+   "url": "https://probiex.gumroad.com/l/offer-pricing-stress-test",
+   "summary": "A 60-point offer diagnostic scorecard, 20 pricing objection scripts, and a 3-tier packaging rebuild system for SaaS.",
+   "format": "60-PT SCORECARD + SCRIPTS",
+   "category": "RUN SOLO",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Package Doctor: Digital Download Preflight CLI",
+   "slug": "package-doctor-cli",
+   "url": "https://probiex.gumroad.com/l/package-doctor-cli",
+   "summary": "A local Node.js CLI that checks download manifests, missing files, unsafe paths, placeholder text, and file signatures before \u2026",
+   "format": "NODE CLI + MANIFEST BUILDER",
+   "category": "BUILDS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The One-Page Personal Site",
+   "slug": "personal-landing-page",
+   "url": "https://probiex.gumroad.com/l/personal-landing-page",
+   "summary": "A dependency-free one-page personal site with dark mode, deployable anywhere in minutes.",
+   "format": "ONE FILE \u00b7 0 DEPS",
+   "category": "BUILDS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Pitch Deck Builder",
+   "slug": "pitch-deck-builder",
+   "url": "https://probiex.gumroad.com/l/pitch-deck-builder",
+   "summary": "A 16-slide investor deck template with a worked example, speaker notes, and one question answered per slide.",
+   "format": "16 SLIDES + PPTX",
+   "category": "CAREER & TEACHING",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Pricing Calculator",
+   "slug": "pricing-calculator",
+   "url": "https://probiex.gumroad.com/l/pricing-calculator",
+   "summary": "Van Westendorp bands, value-metric selection, and three tiers, as a workbook.",
+   "format": "BANDS + TIERS",
+   "category": "FINANCE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Runway & Breakeven Calculator",
+   "slug": "runway-breakeven-calculator",
+   "url": "https://probiex.gumroad.com/l/runway-breakeven-calculator",
+   "summary": "How many months of cash you actually have.",
+   "format": "RUNWAY MATH",
+   "category": "FINANCE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "SaaS Founder Copy Vault",
+   "slug": "saas-founder-copy-vault",
+   "url": "https://probiex.gumroad.com/l/saas-founder-copy-vault",
+   "summary": "80+ proven copy blocks for launches, emails, and landing pages.",
+   "format": "50+ BLOCKS",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "SaaS Metrics Dashboard Kit",
+   "slug": "saas-metrics-dashboard",
+   "url": "https://probiex.gumroad.com/l/saas-metrics-dashboard",
+   "summary": "The 10 survival numbers for SaaS as a workbook you own.",
+   "format": "XLSX + PDF",
+   "category": "FINANCE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Security Questionnaire Vault",
+   "slug": "security-questionnaire",
+   "url": "https://probiex.gumroad.com/l/security-questionnaire",
+   "summary": "80 battle-tested security questionnaire answers, evidence mapping, and a 30-minute prep checklist for closing enterprise deals.",
+   "format": "80 ANSWERS + INDEX",
+   "category": "SHIP SAFE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Ship Your SaaS in 30 Days",
+   "slug": "ship-saas-30-days",
+   "url": "https://probiex.gumroad.com/l/ship-saas-30-days",
+   "summary": "A one-month playbook from zero to paid.",
+   "format": "30-DAY PLAN",
+   "category": "BUILDS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Silent Churn Rescue Kit",
+   "slug": "silent-churn-rescue-kit",
+   "url": "https://probiex.gumroad.com/l/silent-churn-rescue-kit",
+   "summary": "A first-7-days activation system that stops silent churn before it starts.",
+   "format": "7-DAY SYSTEM",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "One-Person Agency Engine",
+   "slug": "solo-agency-engine",
+   "url": "https://probiex.gumroad.com/l/solo-agency-engine",
+   "summary": "Build a profitable solo agency without burning out. Rate math, client scoring, capacity rules.",
+   "format": "RATE + CAPACITY",
+   "category": "OPERATIONS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Transactional Email Kit",
+   "slug": "transactional-email-kit",
+   "url": "https://probiex.gumroad.com/l/transactional-email-kit",
+   "summary": "Eight lifecycle emails coded to render in Gmail and Outlook, with a send map and QA checklist.",
+   "format": "8 HTML EMAILS",
+   "category": "BUILDS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Trust & Legal Pages Pack",
+   "slug": "trust-legal-pages",
+   "url": "https://probiex.gumroad.com/l/trust-legal-pages",
+   "summary": "Six plain-English legal and trust pages an app needs before checkout, with annotations on what each clause protects.",
+   "format": "6 PAGES + INVENTORY",
+   "category": "SHIP SAFE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Vibe-Code Rescue Kit",
+   "slug": "vibe-code-rescue",
+   "url": "https://probiex.gumroad.com/l/vibe-code-rescue",
+   "summary": "A 60-point audit, 17-check CLI, 15 fix prompts, RLS pack, and three launch runbooks for AI-built apps.",
+   "format": "CLI + 60-POINT AUDIT",
+   "category": "SHIP SAFE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Titles & Hooks Scorecard",
+   "slug": "video-titles-scorecard",
+   "url": "https://probiex.gumroad.com/l/video-titles-scorecard",
+   "summary": "Score video titles and hooks against six checks; twelve title patterns and a ship log included.",
+   "format": "6 CHECKS \u00b7 30 PTS",
+   "category": "GETTING CUSTOMERS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Voice AI System",
+   "slug": "voice-ai-system",
+   "url": "https://probiex.gumroad.com/l/voice-ai-system",
+   "summary": "Clone your process, not your voice.",
+   "format": "SCHEMA + GUIDE",
+   "category": "AI & PROMPTS",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The Warm Outbound Engine",
+   "slug": "warm-outbound",
+   "url": "https://probiex.gumroad.com/l/warm-outbound",
+   "summary": "Trigger-based prospecting, 5-touch high-conversion sequences, 40 signal reply templates, and a weekly pipeline review system.",
+   "format": "5-TOUCH CADENCE + 40 TEMPLATES",
+   "category": "GET FOUND",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "The X / Twitter Growth Playbook",
+   "slug": "x-growth-playbook",
+   "url": "https://probiex.gumroad.com/l/x-growth-playbook",
+   "summary": "An organic audience and customer acquisition system for solo founders: 50 hook frameworks, 30-day calendar, and launch thread \u2026",
+   "format": "PLAYBOOK + CALENDAR",
+   "category": "GET FOUND",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "X Monetization: Original Content Rewards Field Guide",
+   "slug": "x-monetization-playbook",
+   "url": "https://probiex.gumroad.com/l/x-monetization-playbook",
+   "summary": "A dated eligibility workbook, original-content policy guide, 30 hooks, 10 thread outlines, and a weekly review sheet.",
+   "format": "POLICY GUIDE + WORKSHEETS",
+   "category": "GET FOUND",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "India Global Payments Launchpad: Get Paid From Abroad",
+   "slug": "india-global-payments-launchpad",
+   "url": "https://probiex.gumroad.com/l/india-global-payments-launchpad",
+   "summary": "A browser route finder, payout calculator, provider comparison, export paperwork workflow, Lemon Squeezy migration plan, templates, and a ledger checker for Indian sellers who get paid from abroad.",
+   "format": "ROUTE FINDER + LEDGER CHECKER",
+   "category": "FINANCE",
+   "free": false,
+   "next": null
+  },
+  {
+   "name": "Stripe Is Hard in India: The 60 Second Payment Route Check",
+   "slug": "free-india-payment-route-check",
+   "url": "https://probiex.gumroad.com/l/free-india-payment-route-check",
+   "summary": "A 60 second check that shows Indian sellers their likely payment route for getting paid from abroad, plus what to verify before committing.",
+   "format": "FREE / 60-SECOND CHECK",
+   "category": "FINANCE",
+   "free": true,
+   "next": "https://probiex.gumroad.com/l/india-global-payments-launchpad"
+  }
+ ]
+}
